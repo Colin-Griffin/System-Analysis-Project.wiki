@@ -5,8 +5,7 @@
 
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
-<--![Wireframe for mobile app conversion](-->
-Initial Wireframe sketch
+
 ![Wireframe Template Image](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-08-30%20at%203.08.33%20PM.png)
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
@@ -14,7 +13,6 @@ Initial Wireframe sketch
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
 1. Enter them here based on your notes
 2. From Monday's class
-
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
 Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
