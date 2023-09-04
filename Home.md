@@ -1,2 +1,1 @@
-![Classes Image](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Classes_Is321.PNG)Welcome to the System-Analysis-Project wiki!
- 
+![Wireframe Template Image](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-08-30%20at%203.08.33%20PM.png)
