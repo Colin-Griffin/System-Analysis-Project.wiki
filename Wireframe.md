@@ -5,7 +5,7 @@
 
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
-![Wireframe for mobile app conversion](
+<--![Wireframe for mobile app conversion](-->
 Initial Wireframe sketch
 ![Wireframe Template Image](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-08-30%20at%203.08.33%20PM.png)
 <!-- ## = Heading 2 just like Word but made for websites to render -->
