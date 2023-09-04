@@ -32,7 +32,7 @@ Here we list any items removed due to space restrictions and why they were ("not
 
 No other items were removed from the initial mockup.
 ## OODA?
-When breaking it down to the needs it is really simple to create something, First you need to identify what the needs of the problem is. Im this case the need was to convert the Millikin website to a mobile site. You need to find the purpose of the website, then find out how you can convert those needs to mobile. If you were looking outside of the needs then the base reason to have the website could be at risk. 
+When breaking it down to the needs it is reall# ## ### # y simple to create something, First you need to identify what the needs of the problem is. Im this case the need was to convert the Millikin website to a mobile site. You need to find the purpose of the website, then find out how you can convert those needs to mobile. If you were looking outside of the needs then the base reason to have the website could be at risk. 
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
