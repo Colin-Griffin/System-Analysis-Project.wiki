@@ -3,11 +3,8 @@
 
 ***
 
-<!-- Heading one contains the initial wireframe, you add heading using "#" at the start of the line or the "h1" to "h3" above -->
-<!-- # = heading number (so ### = h3) -->
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
-<!-- We'll link to our diagram in the diagrams folder within our repository -->
 ![Wireframe for mobile app conversion](
 ![Image for Wireframe Template ](https://github.com/Colin-Griffin/System-Analysis-Project/tree/main/images))
 
