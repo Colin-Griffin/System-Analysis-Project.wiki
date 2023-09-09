@@ -1,5 +1,5 @@
-![Image for classes](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Classes_Is321.JPG)
-# This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
+
+# This is an example  wireframes
 
 ***
 
