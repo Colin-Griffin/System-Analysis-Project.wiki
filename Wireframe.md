@@ -11,13 +11,14 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body.
-1. Is a good website.
-2. This website is geared more for people applying compared to current students.
-3. We have Other websites such as MyMillikin And MUonline that students access more often.
-4. Everything was clearly labeled and almost everything someone would need is right there. 
+1. You are able to get back to the home page at any point by clicking the Millikin Logo
+2. The updated menu is a hamburger menu that is accessed by clicking the 3 lines at the top left.
+3. At any point a user can click the search at the top right of the screen to look something on the website up. 
+4. We tried to keep the same vibe as the original desktop website while making it compatible for a mobile device.
 
 ## Changes made to convert functions
-There are a lot of things that you have to think about when making a mobile version of a website. The first is that the sizing is going to be very different, for a computer it is going to be more horizontal, where a phone is going to be more vertical. We wanted to keep the same feel of the Millikin website while making it compatible for mobile users. The first thing we thought of was the drop down menus. We decided to add a button with three lines. When clicked it will pop out and this is where the drop down menus will be. (as shown). The millikin Logo will be at the top middle of the screen that anytime you click it it will take you back to your homepage. There is a search bar that you can click and when clicked you are able to search for anything on the millikin website instead of trying to find it manually. Finally there is a Apply And A visit button that will be very front and center.  The Photo/Photos that are used would be the entire backgorund of the screen with all of the functions being in front of them. 
+There are a lot of things that you have to think about when making a mobile version of a website. The first is that the sizing is going to be very different, for a computer it is going to be more horizontal, where a phone is going to be more vertical. We wanted to keep the same feel of the Millikin website while making it compatible for mobile users. The first thing we thought of was the drop down menus. We decided to add a button with three lines. When clicked it will pop out and this is where the drop down menus will be. (as shown). The millikin Logo will be at the top middle of the screen that anytime you click it it will take you back to your homepage. There is a search bar that you can click and when clicked you are able to search for anything on the millikin website instead of trying to find it manually. Finally there is a Apply And A visit button that will be very front and center.  The Photo/Photos that are used would be the entire backgorund of the screen with all of the functions being in front of them. _(see Image below for the meaning of the colors)_
+![Image for info](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Info.png)
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
