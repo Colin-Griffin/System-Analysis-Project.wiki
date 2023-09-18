@@ -5,6 +5,7 @@
 *** 
 Welcome to The System Analysis Project wiki Created by Colin-Griffin And Msanaa-Bosland
 
+![Image for Website Wireframe](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/CMTDWireframeWebsite.png)
 
 
 ## List of Essential Functions
