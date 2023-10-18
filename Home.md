@@ -28,5 +28,12 @@ The main function of the Main Information Pages is to display information on the
 2. Main Information Pages
 > * Due to each Main Information Page being incredibly similar to one another, we added another way to distinguish them from one another. When you are on the Main Information Page for a certain sport, the corresponding sport button in the top banner changes color. 
 
+***
+## Elicitation Form 
+This form has a few different things that it is trying to find. For the most part this form is meant to gain info about people's experiences, and if there is anything that we could change with our website. An example would be question #2 which is asking to rate the user's experience with CMTD. Another example is question #5 asking the user what device they use.The goal of these questions is to collect basic knowledge about the user that may be important statistically. For example, through the combination of these two forms, we may calculate if those who use a specific system to access CMTD have a worse experience. As the form progresses, the questions become a bit more specific, with questions such as: #3 Is there any feature that should be added to CMTD? and #4 What is something you Like or Dislike about CMT? These questions are more geared towards finding answers on how CMTD runs, and what the user believes CMTD does well or badly. Finally, we end the form with a simple question: Would you recommend CMTD to a friend? This question is meant to gain a more accurate rating of CMTD, it is meant to be an honest reflection of what the customer thinks about CMTD and what could be improved to elevate it to the next level.
+
+For the design we decided to keep it on the side of basic. We changed the color to match our logos color thyme. We chose a variety of different kinds of questions so we could get different kinds of feedback, while also keeping the user engaged by switching things up. For any yes or no explain question we decided to keep it one question instead of a yes or no and an additional explain. We did this so it would look better and so the user could choose to put as little or as much as they want.
+
+
 
 
