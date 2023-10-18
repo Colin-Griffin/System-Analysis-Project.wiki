@@ -34,8 +34,10 @@ This form has a few different things that it is trying to find. For the most par
 
 For the design we decided to keep it on the side of basic. We changed the color to match our logos color thyme. We chose a variety of different kinds of questions so we could get different kinds of feedback, while also keeping the user engaged by switching things up. For any yes or no explain question we decided to keep it one question instead of a yes or no and an additional explain. We did this so it would look better and so the user could choose to put as little or as much as they want.
 
+Results:
 ![Image for form chart](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-10-17%20at%2010.50.32%20PM.png)
 
-
+Example of form:
+![image for form pt1](https://github.com/Colin-Griffin/System-Analysis-Project/commit/e8a044b53ff8ffaaf96bb9de10df69e630d53c1b)
 
 
