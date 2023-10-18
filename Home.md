@@ -39,3 +39,5 @@ Results:
 
 Example of form:
 ![Image for form 1](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-10-17%20at%2010.57.31%20PM.png)
+
+![Image for form 2](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-10-17%20at%2010.57.44%20PM.png)
