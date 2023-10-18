@@ -40,4 +40,4 @@ Results:
 Example of form:
 ![image for form pt1](https://github.com/Colin-Griffin/System-Analysis-Project/commit/e8a044b53ff8ffaaf96bb9de10df69e630d53c1b)
 
-
+![Image for form 1](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-10-17%20at%2010.57.31%20PM.png)
