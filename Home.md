@@ -46,6 +46,7 @@ Example of form:
 
 
 
+***
 Scrum 
 
 Why is this the best possible methodology for this project? 
@@ -66,19 +67,6 @@ It is often only successful with experienced members.
 How does this apply to this project. 
 
 I believe that the greatest strength of Scum is the speed and efficiency that it provides. Scrum would allow the project to be completed in a quick manner, while also obtaining and utilizing feedback from the users. In addition, one of the biggest disadvantages for Scrum, would not affect our team that is working on CMTD. The disadvantage I am speaking about is Scrum being rather incompatible with larger teams, since our team is rather small. 
-
-
-
-
-
-
-
-
-
-
-
-
-***
 
 
 Kanban  
