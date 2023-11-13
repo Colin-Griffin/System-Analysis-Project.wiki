@@ -43,3 +43,61 @@ Example of form:
 ![for image of form 3](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-10-17%20at%2010.57.39%20PM.png)
 
 ![Image for form 2](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-10-17%20at%2010.57.44%20PM.png)
+
+
+
+Scrum 
+
+Why is this the best possible methodology for this project? 
+
+Scum is an incredibly adaptive methodology that can solve a wide variety of problems. Through the three pillars of scrum - transparency, inspection, and adaptation - Scrum creates flexibility and efficiency that may not be available in other methods. The transparency of Scrum will allow members of the team to completely understand the work that both their team members and themselves need to and have already done. Frequent inspection allows for team members to quickly detect issues that may have or already have occurred during the process, this process is made easier due to the transparency that Scrum advocates for. Finally, through the previous two pillars of Scrum, team members are also able to adapt to changes to avoid making bigger deviations or problems in the future.  
+
+Advantages and Disadvantages of the methodology
+
+Advantages of Scrum: 
+Scrum would allow for the project to be completed both quickly and efficiently
+It aids in dividing the work required for the completion of the project by dividing it into sprints. 
+While the project is completed through Scrum, the team can get feedback from the users. 
+Disadvantages of Scrum:
+Creating a quality product will be difficult since the only time that a Scrum team would learn if a product is of high enough quality is after a large amount of testing.
+Scrum is not very compatible with larger teams.
+It is often only successful with experienced members. 
+
+How does this apply to this project. 
+
+I believe that the greatest strength of Scum is the speed and efficiency that it provides. Scrum would allow the project to be completed in a quick manner, while also obtaining and utilizing feedback from the users. In addition, one of the biggest disadvantages for Scrum, would not affect our team that is working on CMTD. The disadvantage I am speaking about is Scrum being rather incompatible with larger teams, since our team is rather small. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kanban  
+
+Why is this the best possible methodology for this project? 
+
+This method is optimal for this project for several different reasons. The Kanban method is a method that is very similar to Agile, Where Kaban uses a visual system that can be done both in the real world and online, that speeds up the progress of a project. Creating separate tasks to complete and checking them off when you complete them. This is best for our project because we already have a Kanban Board that is on our Wiki page. All we need to do is update the board with tasks that we are currently doing and things we need to do and we would be starting with Kanban. 
+
+Advantages and Disadvantages of the methodology
+Advantages of Kanban:
+Kanban allows for a visual representation of the tasks you have. Where other methods do not allow you to visualize your tasks. 
+Efficiency is increased because users are able to work towards a specific task. 
+Ability to focus goes up due to tasks, often users will lose track of focus because there are long projects, but Kanban uses shorter tasks focused on the delivery. 
+
+Disadvantages of Kanban:
+When users add too much, or do not have enough information on their boards. This leads to a problem that makes it difficult to use properly. 
+Lack of timed sprints that don't have any time requirements. 
+
+How does this apply to this project. 
+
+I would suggest using this in our project. I think that it is something that would be very beneficial to use. Even if it is just for assignments it would be a great thing that we can see and plan out the things that we are doing. I am a huge visual person when it comes to doing my work, If we used the Kanban board we would be able to visualize and plan out out project better and more in advance. 
+
+
