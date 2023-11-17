@@ -91,7 +91,5 @@ I would suggest using this in our project. I think that it is something that wou
 
 ![Image For DFD 1](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-11-16%20at%208.10.42%20PM.png)
 
-![Image for Dfd 1.2](https://github.com/Colin-Griffin/System-Analysis-Project/commit/c65de2cb5fe0513b98c8fb102c86933fe14106bc)
 
-![DFD image 2](https://github.com/Colin-Griffin/System-Analysis-Project/commit/b3c5ee77604d10a7d9e198ca02bd467bd7445c3d)
-
+![Image for the dfd 2](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-11-16%20at%208.10.51%20PM.png)
