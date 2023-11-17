@@ -89,4 +89,7 @@ How does this apply to this project.
 
 I would suggest using this in our project. I think that it is something that would be very beneficial to use. Even if it is just for assignments it would be a great thing that we can see and plan out the things that we are doing. I am a huge visual person when it comes to doing my work, If we used the Kanban board we would be able to visualize and plan out out project better and more in advance. 
 
+![Image for DFD 1](https://github.com/Colin-Griffin/System-Analysis-Project/blob/main/images/Screenshot%202023-11-16%20at%208.10.31%20PM.png)
+
+
 
