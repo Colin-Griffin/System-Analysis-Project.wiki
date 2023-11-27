@@ -47,6 +47,7 @@ Example of form:
 
 
 ***
+## Journal 2
 Scrum 
 
 Why is this the best possible methodology for this project? 
